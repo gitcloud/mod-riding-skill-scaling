@@ -1,0 +1,119 @@
+[worldserver]
+
+###################################################################################################
+# RIDING SKILL SCALING CONFIGURATION
+#
+#   Speed Multiplier Reference:
+#     1.00 = +0%   (Normal Running Speed)
+#     1.60 = +60%  (Level 10 Apprentice Ground)
+#     2.00 = +100% (Level 20 Midnight Retail Ground)
+#     2.50 = +150% (WotLK Expert Flying)
+#     3.20 = +220% (Midnight Retail Expert Flying)
+#     3.80 = +280% (WotLK Artisan Flying)
+#     4.10 = +310% (WotLK Master Flying)
+#     5.20 = +420% (Midnight Retail Artisan Flying)
+###################################################################################################
+
+###################################################################################################
+# GENERAL SETTINGS
+###################################################################################################
+
+#
+#    ModRidingSkillScaling.Enable
+#        Description: Turns the entire module on or off.
+#        Default:     1 - (On)
+#                     0 - (Off)
+
+ModRidingSkillScaling.Enable = 1
+
+#
+#    ModRidingSkillScaling.GMsOnly
+#        Description: Limits speed scaling to GM accounts only.
+#        Default:     0 - (All players)
+#                     1 - (GMs only)
+
+ModRidingSkillScaling.GMsOnly = 0
+
+#
+#    ModRidingSkillScaling.Debug
+#        Description: Shows a chat message with your applied speed when mounting up.
+#        Default:     0 - (Off)
+#                     1 - (On)
+
+ModRidingSkillScaling.Debug = 0
+
+###################################################################################################
+# MOUNT & ZONE RULES
+###################################################################################################
+
+#
+#    ModRidingSkillScaling.ScaleGroundMounts
+#        Description: Scales ground mount speed based on your trained riding skill.
+#        Default:     1 - (Yes)
+#                     0 - (No)
+
+ModRidingSkillScaling.ScaleGroundMounts = 1
+
+#
+#    ModRidingSkillScaling.ScaleFlyingMounts
+#        Description: Scales flying mount air speed based on your trained riding skill.
+#        Default:     1 - (Yes)
+#                     0 - (No)
+
+ModRidingSkillScaling.ScaleFlyingMounts = 1
+
+#
+#    ModRidingSkillScaling.FlyingMountGroundSpeed
+#        Description: Boosts flying mounts when walking on the ground instead of flying.
+#        Default:     1 - (Yes)
+#                     0 - (No)
+
+ModRidingSkillScaling.FlyingMountGroundSpeed = 1
+
+#
+#    ModRidingSkillScaling.Level10Unlock
+#        Description: Unlocks Apprentice at Level 10, Journeyman at Level 20, and alerts at Level 10.
+#        Default:     1 - (Yes)
+#                     0 - (No)
+
+ModRidingSkillScaling.Level10Unlock = 1
+
+###################################################################################################
+# SPEED MULTIPLIERS
+###################################################################################################
+
+#
+#    ModRidingSkillScaling.Speed.Untrained
+#        Description: Speed multiplier when mounted without any riding skill trained.
+#        Default:     1.00 - (+0% normal run speed)
+
+ModRidingSkillScaling.Speed.Untrained = 1.00
+
+#
+#    ModRidingSkillScaling.Speed.Ground.Apprentice
+#        Description: Ground mount speed for Apprentice Riding (Skill 75 / Level 10).
+#        Default:     1.60 - (+60% ground speed)
+
+ModRidingSkillScaling.Speed.Ground.Apprentice = 1.60
+
+#
+#    ModRidingSkillScaling.Speed.Ground.Journeyman
+#        Description: Ground mount speed for Journeyman Riding (Skill 150 / Level 20).
+#        Default:     2.00 - (+100% Midnight Retail ground speed)
+
+ModRidingSkillScaling.Speed.Ground.Journeyman = 2.00
+
+#
+#    ModRidingSkillScaling.Speed.Fly.Expert
+#        Description: Flying mount air speed for Expert Riding (Skill 225).
+#        Default:     3.20 - (+220% Midnight Retail flying speed)
+
+ModRidingSkillScaling.Speed.Fly.Expert = 3.20
+
+#
+#    ModRidingSkillScaling.Speed.Fly.Artisan
+#        Description: Flying mount air speed for Artisan Riding (Skill 300).
+#        Default:     5.20 - (+420% Midnight Retail flying speed)
+
+ModRidingSkillScaling.Speed.Fly.Artisan = 5.20
+

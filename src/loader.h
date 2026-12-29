@@ -1,0 +1,6 @@
+#ifndef MOD_RIDING_SKILL_SCALING_LOADER_H
+#define MOD_RIDING_SKILL_SCALING_LOADER_H
+
+void AddSC_mod_riding_skill_scaling();
+
+#endif // MOD_RIDING_SKILL_SCALING_LOADER_H
